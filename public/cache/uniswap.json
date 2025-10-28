@@ -1,0 +1,10 @@
+{
+  "uniswap": {
+    "eur": 5.3,
+    "eur_market_cap": 3183735007.6385627,
+    "eur_24h_vol": 266748594.70875373,
+    "eur_24h_change": 0.2845304857132642
+  },
+  "timestamp": "2025-10-22T10:29:35.278Z",
+  "source": "build-time-cache"
+}

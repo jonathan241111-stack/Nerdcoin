@@ -1,0 +1,10 @@
+{
+  "chainlink": {
+    "eur": 15.06,
+    "eur_market_cap": 10491670783.817743,
+    "eur_24h_vol": 1039805616.7048469,
+    "eur_24h_change": -2.04556550099859
+  },
+  "timestamp": "2025-10-22T10:29:35.276Z",
+  "source": "build-time-cache"
+}

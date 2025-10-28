@@ -1,0 +1,10 @@
+{
+  "ripple": {
+    "eur": 2.06,
+    "eur_market_cap": 123455539968.22855,
+    "eur_24h_vol": 3886438636.834538,
+    "eur_24h_change": -0.790634360114986
+  },
+  "timestamp": "2025-10-22T10:29:35.277Z",
+  "source": "build-time-cache"
+}

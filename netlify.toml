@@ -1,0 +1,46 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Netlify Functions configuratie
+[functions]
+  directory = "netlify/functions"
+
+# ✅ Nieuwe manier voor Scheduled Functions (zonder verouderde plugin)
+# Gebruik in je code:
+# import { schedule } from "@netlify/functions"
+# export const handler = schedule("* * * * *", async () => { ... })
+
+# Headers voor betere caching
+[[headers]]
+  for = "/api/*"
+  [headers.values]
+    Cache-Control = "public, max-age=60"
+    Access-Control-Allow-Origin = "*"
+
+[[headers]]
+  for = "*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+# Redirects voor API calls naar Netlify Functions
+[[redirects]]
+  from = "/api/cached-data/*"
+  to = "/.netlify/functions/get-cached-data?symbol=:splat"
+  status = 200
+
+# PWA Support
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
